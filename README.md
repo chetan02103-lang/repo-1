@@ -1,3 +1,4 @@
 # repo-1
-This is my first repository
+This is my first Git Repository.
+</br>
 Author - Chetan H A
